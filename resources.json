@@ -1,0 +1,37 @@
+{
+  "topic": "مساعد",
+  "slug": "msaad",
+  "topics": [
+    "dubai",
+    "rtl",
+    "arabic",
+    "insulation",
+    "hvac",
+    "maintenance-checklist",
+    "github-pages",
+    "plumbing",
+    "static-site",
+    "riyadh",
+    "home-maintenance",
+    "water-calculator",
+    "ac-maintenance",
+    "saudi-arabia",
+    "water-leak-detection"
+  ],
+  "sections": [
+    "مساعد",
+    "معايير اختيار مقدمي الخدمة الفنية",
+    "مصفوفة مقارنة نطاقات العمل والخدمات",
+    "منهجية تنفيذ أعمال الصيانة والإصلاح",
+    "التحديات المحلية وأخطاء الصيانة الشائعة",
+    "الأسئلة المتكررة حول الخدمات الفنية",
+    "كيف أضمن جودة الفني الذي يتم اختياره عبر مساعد؟",
+    "هل تختلف تكاليف الصيانة بناءً على نوع المبنى؟"
+  ],
+  "referenceUrl": "https://musaaed.com/",
+  "files": [
+    "README.md",
+    "CHECKLIST.md",
+    "resources.json"
+  ]
+}
